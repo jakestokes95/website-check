@@ -27,6 +27,9 @@ const report = {
   notes: [],
 };
 
+// A normal desktop Chrome user agent: some hosts block "HeadlessChrome".
+const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function normalise(href, base) {
@@ -118,6 +121,10 @@ async function inspectPage(page) {
     const spamWidgets = {
       turnstileFrames: [...document.querySelectorAll("iframe")].filter((f) => /challenges\.cloudflare\.com/.test(f.src)).length,
       turnstileContainers: document.querySelectorAll(".cf-turnstile, [id^='cf-chl-widget'], div[class*='turnstile']").length,
+      // Turnstile draws its box inside a closed shadow root, so measure the container instead.
+      turnstileRendered: [...document.querySelectorAll(".cf-turnstile, [id^='cf-chl-widget'], div[class*='turnstile']")]
+        .some((el) => el.getBoundingClientRect().height >= 40),
+      recaptchaElements: document.querySelectorAll(".g-recaptcha, [data-sitekey]").length,
       recaptchaFrames: [...document.querySelectorAll("iframe")].filter((f) => /recaptcha/.test(f.src)).length,
       recaptchaBadge: !!document.querySelector(".grecaptcha-badge"),
       grecaptchaLoaded: typeof window.grecaptcha !== "undefined",
@@ -149,8 +156,8 @@ async function crawlSite(browser, site) {
   const seen = new Set(queue);
   const externals = new Map();
 
-  const desktop = await browser.newContext({ viewport: { width: 1366, height: 900 }, userAgent: undefined });
-  const mobile = await browser.newContext({ ...devices["iPhone 13"] });
+  const desktop = await browser.newContext({ viewport: { width: 1366, height: 900 }, userAgent: UA, locale: "en-NZ", timezoneId: "Pacific/Auckland" });
+  const mobile = await browser.newContext({ ...devices["iPhone 13"], locale: "en-NZ", timezoneId: "Pacific/Auckland" });
   const page = await desktop.newPage();
   const mpage = await mobile.newPage();
 
@@ -245,7 +252,7 @@ async function crawlSite(browser, site) {
 
 async function checkUrlInBrowser(browser, url) {
   // Follows redirects like a real visitor and reports where it ends up.
-  const ctx = await browser.newContext();
+  const ctx = await browser.newContext({ userAgent: UA, locale: "en-NZ" });
   const page = await ctx.newPage();
   const chain = [];
   page.on("response", (r) => {
@@ -288,7 +295,7 @@ async function checkExternal(request, item) {
 async function main() {
   await fs.rm(OUT, { recursive: true, force: true });
   await fs.mkdir(SHOTS, { recursive: true });
-  const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
+  const browser = await chromium.launch({ args: ["--disable-http2", "--disable-blink-features=AutomationControlled"], ...(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {}) });
 
   const externals = [];
   for (const site of SITES) externals.push(...(await crawlSite(browser, site)));
@@ -310,7 +317,7 @@ async function main() {
   for (const u of [...new Set(old)]) report.oldLinks.push(await checkUrlInBrowser(browser, u));
 
   // External links and embeds: only check that they load.
-  const ctx = await browser.newContext();
+  const ctx = await browser.newContext({ userAgent: UA, locale: "en-NZ" });
   const seen = new Set();
   for (const e of externals) {
     if (seen.has(e.url)) continue;
