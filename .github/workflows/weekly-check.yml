@@ -2,9 +2,9 @@ name: Weekly website check
 
 on:
   schedule:
-    # Mondays 05:17 UTC (6:17am Prague in winter, 7:17am in summer).
+    # Mondays 04:17 UTC (5:17am Prague in winter, 6:17am in summer).
     # The Claude task that reads the results runs at 7:39am Prague time.
-    - cron: "17 5 * * 1"
+    - cron: "17 4 * * 1"
   workflow_dispatch: {}
   # Also run when the script, the old-links list or this workflow changes.
   push:
