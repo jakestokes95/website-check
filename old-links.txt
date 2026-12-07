@@ -1,0 +1,7 @@
+# Old URLs Google still lists. One per line. The weekly check opens each one
+# and reports whether it loads, redirects to the new site, or breaks.
+# The Claude weekly task adds any new ones it finds in Google.
+https://www.encoreschoolofmusic.co.nz/term-dates/
+https://www.encoreschoolofmusic.co.nz/contact-us/
+https://www.encoreschoolofmusic.co.nz/wellington-music-lessons/
+https://www.encoreschoolofmusic.co.nz/tots--kids-groups.html

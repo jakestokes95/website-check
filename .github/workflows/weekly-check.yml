@@ -1,0 +1,36 @@
+name: Weekly website check
+
+on:
+  schedule:
+    # Mondays 05:17 UTC (6:17am Prague in winter, 7:17am in summer).
+    # The Claude task that reads the results runs at 7:39am Prague time.
+    - cron: "17 5 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: website-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node check.mjs
+      - name: Save results
+        run: |
+          git config user.name "website-check bot"
+          git config user.email "website-check@users.noreply.github.com"
+          git add -A results
+          git commit -m "Weekly check results $(date -u +%Y-%m-%d)" || echo "No changes"
+          git pull --rebase --autostash || true
+          git push
