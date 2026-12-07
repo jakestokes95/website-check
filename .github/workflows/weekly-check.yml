@@ -6,6 +6,13 @@ on:
     # The Claude task that reads the results runs at 7:39am Prague time.
     - cron: "17 5 * * 1"
   workflow_dispatch: {}
+  # Also run when the script, the old-links list or this workflow changes.
+  push:
+    branches: [main]
+    paths:
+      - check.mjs
+      - old-links.txt
+      - .github/workflows/weekly-check.yml
 
 permissions:
   contents: write
