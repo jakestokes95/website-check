@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-07T09:39:05.569Z",
+ "startedAt": "2026-12-07T09:43:52.750Z",
  "sites": {
   "apollo": {
    "name": "Apollo Music",
@@ -8,8 +8,8 @@
     {
      "url": "https://apollomusic.co.nz/",
      "slug": "home",
-     "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://apollomusic.co.nz/\nCall log:\n  - navigating to \"https://apollomusic.co.nz/\", waiting until \"domcontentloaded\"\n",
-     "loadMs": 829
+     "error": "Error: page.goto: net::ERR_EMPTY_RESPONSE at https://apollomusic.co.nz/\nCall log:\n  - navigating to \"https://apollomusic.co.nz/\", waiting until \"domcontentloaded\"\n",
+     "loadMs": 826
     }
    ]
   },
@@ -21,7 +21,7 @@
      "url": "https://encoreschoolofmusic.co.nz/",
      "slug": "home",
      "status": 200,
-     "loadMs": 3064,
+     "loadMs": 3634,
      "finalUrl": "https://encoreschoolofmusic.co.nz/",
      "title": "Encore School Music in Wellington | Piano, Guitar & Drum Lessons",
      "h1": [
@@ -35,6 +35,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -60,7 +62,7 @@
      "url": "https://encoreschoolofmusic.co.nz/one-on-one-music-lessons",
      "slug": "one-on-one-music-lessons",
      "status": 200,
-     "loadMs": 2613,
+     "loadMs": 2393,
      "finalUrl": "https://encoreschoolofmusic.co.nz/one-on-one-music-lessons",
      "title": "One-on-One Music Lessons in Wellington | Encore School of Music",
      "h1": [
@@ -74,6 +76,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -99,7 +103,7 @@
      "url": "https://encoreschoolofmusic.co.nz/tots-kids-music-groups",
      "slug": "tots-kids-music-groups",
      "status": 200,
-     "loadMs": 2377,
+     "loadMs": 2450,
      "finalUrl": "https://encoreschoolofmusic.co.nz/tots-kids-music-groups",
      "title": "Toddler Music Classes Wellington | Encore School of Music",
      "h1": [
@@ -113,6 +117,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -138,7 +144,7 @@
      "url": "https://encoreschoolofmusic.co.nz/info-and-pricing",
      "slug": "info-and-pricing",
      "status": 200,
-     "loadMs": 2378,
+     "loadMs": 2413,
      "finalUrl": "https://encoreschoolofmusic.co.nz/info-and-pricing",
      "title": "Info & Pricing | Encore School of Music Wellington",
      "h1": [
@@ -152,6 +158,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -177,7 +185,7 @@
      "url": "https://encoreschoolofmusic.co.nz/meet-the-team",
      "slug": "meet-the-team",
      "status": 200,
-     "loadMs": 2396,
+     "loadMs": 2481,
      "finalUrl": "https://encoreschoolofmusic.co.nz/meet-the-team",
      "title": "Meet Encore School of Music in Wellington | Our Music Teachers",
      "h1": [
@@ -191,6 +199,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -216,7 +226,7 @@
      "url": "https://encoreschoolofmusic.co.nz/contact",
      "slug": "contact",
      "status": 200,
-     "loadMs": 6839,
+     "loadMs": 6223,
      "finalUrl": "https://encoreschoolofmusic.co.nz/contact",
      "title": "Contact Encore School of Music | Music Lessons in Wellington",
      "h1": [
@@ -237,6 +247,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -262,7 +274,7 @@
      "url": "https://encoreschoolofmusic.co.nz/enrol-now",
      "slug": "enrol-now",
      "status": 200,
-     "loadMs": 4317,
+     "loadMs": 3525,
      "finalUrl": "https://encoreschoolofmusic.co.nz/enrol-now",
      "title": "Enrol Now | Encore School of Music Wellington",
      "h1": [
@@ -505,6 +517,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 1,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -512,13 +526,10 @@
      "overflowX": false,
      "scrollWidth": 1366,
      "viewportWidth": 1366,
-     "consoleErrors": [
-      "%c%d font-size:0;color:transparent NaN",
-      "%c%o font-size:0;color:transparent {}"
-     ],
+     "consoleErrors": [],
      "failedRequests": [
-      "FAILED net::ERR_NAME_NOT_RESOLVED https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a662909bcb1d0d9d/CvgxzDU3vAbPtW1OrjK8cpjHbii-vYsb5ChIZMPBX68wEJS3PNsentlg1TzrGWJI-homG3ujkxlyXZtZydMrJ-nBgoCEYInx9XT5OeLOv2V",
-      "401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a662909bcb1d0d9d/1796636385023/30684a03196028551c0f3c83cbbe98800bdff455ba7bdb3721ede587a6b2d2b9/CtDgCiGjdk5W3KPJTIpLSXCPOgYQ11itZzw"
+      "401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a66297a1d8112c74/1796636672604/9ca35cf4b553a84fba8b5064e513c36b03c4ec005321840789367f96e49f2f7d/CposW-lzL7W-ws3VaVyjXdsGqwgJIHkDRUM",
+      "FAILED net::ERR_NAME_NOT_RESOLVED https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a66297a1d8112c74/CvuX6asO3d0F_acq9jxw5c0qvGc3tqe1qNpvrW5PYzwphenHLlPnGnWU6jGTp0saCtf-1T7QYAyFwMhwfqUpBwIwdAhAgl1LpjLTQ0PacgU"
      ],
      "looksBlank": false,
      "looksLikeNotFound": false,
@@ -536,7 +547,7 @@
      "url": "https://encoreschoolofmusic.co.nz/guitar-lessons",
      "slug": "guitar-lessons",
      "status": 200,
-     "loadMs": 3257,
+     "loadMs": 2419,
      "finalUrl": "https://encoreschoolofmusic.co.nz/guitar-lessons",
      "title": "Guitar Lessons in Wellington | Encore School of Music",
      "h1": [
@@ -550,6 +561,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -575,7 +588,7 @@
      "url": "https://encoreschoolofmusic.co.nz/piano-lessons",
      "slug": "piano-lessons",
      "status": 200,
-     "loadMs": 2371,
+     "loadMs": 2401,
      "finalUrl": "https://encoreschoolofmusic.co.nz/piano-lessons",
      "title": "Piano Lessons in Wellington | Encore School of Music",
      "h1": [
@@ -589,6 +602,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -614,7 +629,7 @@
      "url": "https://encoreschoolofmusic.co.nz/singing-lessons",
      "slug": "singing-lessons",
      "status": 200,
-     "loadMs": 2373,
+     "loadMs": 2395,
      "finalUrl": "https://encoreschoolofmusic.co.nz/singing-lessons",
      "title": "Singing Lessons Wellington | Encore School of Music",
      "h1": [
@@ -628,6 +643,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -653,7 +670,7 @@
      "url": "https://encoreschoolofmusic.co.nz/drum-lessons",
      "slug": "drum-lessons",
      "status": 200,
-     "loadMs": 2372,
+     "loadMs": 3225,
      "finalUrl": "https://encoreschoolofmusic.co.nz/drum-lessons",
      "title": "Drum Lessons in Wellington | Encore School of Music",
      "h1": [
@@ -667,6 +684,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -692,7 +711,7 @@
      "url": "https://encoreschoolofmusic.co.nz/violin-lessons",
      "slug": "violin-lessons",
      "status": 200,
-     "loadMs": 2374,
+     "loadMs": 2407,
      "finalUrl": "https://encoreschoolofmusic.co.nz/violin-lessons",
      "title": "Violin Lessons in Wellington | Encore School of Music",
      "h1": [
@@ -706,6 +725,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -731,7 +752,7 @@
      "url": "https://encoreschoolofmusic.co.nz/trinity-music-exams",
      "slug": "trinity-music-exams",
      "status": 200,
-     "loadMs": 16571,
+     "loadMs": 16569,
      "finalUrl": "https://encoreschoolofmusic.co.nz/trinity-music-exams",
      "title": "Trinity Music Exams Wellington | Encore School of Music",
      "h1": [
@@ -752,6 +773,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -761,8 +784,8 @@
      "viewportWidth": 1366,
      "consoleErrors": [],
      "failedRequests": [
-      "FAILED net::ERR_ABORTED https://6aaefb746978.w.hcaptcha.com/logo.png",
-      "FAILED net::ERR_ABORTED https://56a9ec0d3465.w.hcaptcha.com/logo.png"
+      "FAILED net::ERR_ABORTED https://3cd097ef81c5.w.hcaptcha.com/logo.png",
+      "FAILED net::ERR_ABORTED https://9b24360eacf4.w.hcaptcha.com/logo.png"
      ],
      "looksBlank": false,
      "looksLikeNotFound": false,
@@ -780,7 +803,7 @@
      "url": "https://encoreschoolofmusic.co.nz/bass-guitar-lessons",
      "slug": "bass-guitar-lessons",
      "status": 200,
-     "loadMs": 2456,
+     "loadMs": 2448,
      "finalUrl": "https://encoreschoolofmusic.co.nz/bass-guitar-lessons",
      "title": "Bass Guitar Lessons in Wellington | | Encore School of Music",
      "h1": [
@@ -794,6 +817,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -819,7 +844,7 @@
      "url": "https://encoreschoolofmusic.co.nz/ukulele-lessons",
      "slug": "ukulele-lessons",
      "status": 200,
-     "loadMs": 2372,
+     "loadMs": 2385,
      "finalUrl": "https://encoreschoolofmusic.co.nz/ukulele-lessons",
      "title": "Ukulele Lessons in Wellington | Encore School of Music",
      "h1": [
@@ -833,6 +858,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -858,7 +885,7 @@
      "url": "https://encoreschoolofmusic.co.nz/keyboard-lessons",
      "slug": "keyboard-lessons",
      "status": 200,
-     "loadMs": 2380,
+     "loadMs": 2410,
      "finalUrl": "https://encoreschoolofmusic.co.nz/keyboard-lessons",
      "title": "Keyboard Lessons in Wellington | Encore School of Music",
      "h1": [
@@ -872,6 +899,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -897,7 +926,7 @@
      "url": "https://encoreschoolofmusic.co.nz/flute-lessons",
      "slug": "flute-lessons",
      "status": 200,
-     "loadMs": 2426,
+     "loadMs": 2567,
      "finalUrl": "https://encoreschoolofmusic.co.nz/flute-lessons",
      "title": "Flute Lessons in Wellington | Encore School of Music",
      "h1": [
@@ -911,6 +940,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -936,7 +967,7 @@
      "url": "https://encoreschoolofmusic.co.nz/policies",
      "slug": "policies",
      "status": 200,
-     "loadMs": 2372,
+     "loadMs": 2405,
      "finalUrl": "https://encoreschoolofmusic.co.nz/policies",
      "title": "Policies | Encore School of Music",
      "h1": [
@@ -950,6 +981,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -975,7 +1008,7 @@
      "url": "https://encoreschoolofmusic.co.nz/terms-and-conditions",
      "slug": "terms-and-conditions",
      "status": 200,
-     "loadMs": 2371,
+     "loadMs": 2398,
      "finalUrl": "https://encoreschoolofmusic.co.nz/terms-and-conditions",
      "title": "Terms & Conditions | Encore School of Music",
      "h1": [
@@ -989,6 +1022,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -1014,7 +1049,7 @@
      "url": "https://encoreschoolofmusic.co.nz/catch-up-lessons-policy",
      "slug": "catch-up-lessons-policy",
      "status": 200,
-     "loadMs": 2392,
+     "loadMs": 2430,
      "finalUrl": "https://encoreschoolofmusic.co.nz/catch-up-lessons-policy",
      "title": "Catch Up Lessons Policy | Encore School of Music in Wellington",
      "h1": [
@@ -1028,6 +1063,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -1053,7 +1090,7 @@
      "url": "https://encoreschoolofmusic.co.nz/catch-up-lessons-pay-info-for-teachers",
      "slug": "catch-up-lessons-pay-info-for-teachers",
      "status": 200,
-     "loadMs": 2371,
+     "loadMs": 2413,
      "finalUrl": "https://encoreschoolofmusic.co.nz/catch-up-lessons-pay-info-for-teachers",
      "title": "Catch Up Lessons – Pay Info for Teachers | Encore School of Music",
      "h1": [
@@ -1067,6 +1104,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -1092,7 +1131,7 @@
      "url": "https://encoreschoolofmusic.co.nz/privacy-policy",
      "slug": "privacy-policy",
      "status": 200,
-     "loadMs": 2372,
+     "loadMs": 2389,
      "finalUrl": "https://encoreschoolofmusic.co.nz/privacy-policy",
      "title": "Privacy Policy | Encore School of Music",
      "h1": [
@@ -1106,6 +1145,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -1131,7 +1172,7 @@
      "url": "https://encoreschoolofmusic.co.nz/health-safety-child-safety-policy",
      "slug": "health-safety-child-safety-policy",
      "status": 200,
-     "loadMs": 2502,
+     "loadMs": 2387,
      "finalUrl": "https://encoreschoolofmusic.co.nz/health-safety-child-safety-policy",
      "title": "Health, Safety & Child Safety Policy | Encore School of Music",
      "h1": [
@@ -1145,6 +1186,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -1170,7 +1213,7 @@
      "url": "https://encoreschoolofmusic.co.nz/site-disruption-online-lessons-policy",
      "slug": "site-disruption-online-lessons-policy",
      "status": 200,
-     "loadMs": 2375,
+     "loadMs": 2406,
      "finalUrl": "https://encoreschoolofmusic.co.nz/site-disruption-online-lessons-policy",
      "title": "Site Disruption & Online Lessons Policy | Encore School of Music",
      "h1": [
@@ -1184,6 +1227,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -1209,7 +1254,7 @@
      "url": "https://encoreschoolofmusic.co.nz/instrument-hire-policy",
      "slug": "instrument-hire-policy",
      "status": 200,
-     "loadMs": 2541,
+     "loadMs": 2404,
      "finalUrl": "https://encoreschoolofmusic.co.nz/instrument-hire-policy",
      "title": "Instrument Hire Policy in Wellington | Encore School of Music",
      "h1": [
@@ -1223,6 +1268,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -1248,7 +1295,7 @@
      "url": "https://encoreschoolofmusic.co.nz/terms",
      "slug": "terms",
      "status": 200,
-     "loadMs": 2382,
+     "loadMs": 2434,
      "finalUrl": "https://encoreschoolofmusic.co.nz/terms",
      "title": "Page Not Found | Encore School of Music",
      "h1": [
@@ -1262,6 +1309,8 @@
      "spamWidgets": {
       "turnstileFrames": 0,
       "turnstileContainers": 0,
+      "turnstileRendered": false,
+      "recaptchaElements": 0,
       "recaptchaFrames": 0,
       "recaptchaBadge": false,
       "grecaptchaLoaded": false
@@ -1291,12 +1340,12 @@
  "hostVariants": [
   {
    "url": "https://apollomusic.co.nz/",
-   "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://apollomusic.co.nz/\nCall log:\n  - navigating to \"https://apollomusic.co.nz/\", waiting until \"domcontentloaded\"\n",
+   "error": "Error: page.goto: net::ERR_EMPTY_RESPONSE at https://apollomusic.co.nz/\nCall log:\n  - navigating to \"https://apollomusic.co.nz/\", waiting until \"domcontentloaded\"\n",
    "redirectChain": []
   },
   {
    "url": "https://www.apollomusic.co.nz/",
-   "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.apollomusic.co.nz/\nCall log:\n  - navigating to \"https://www.apollomusic.co.nz/\", waiting until \"domcontentloaded\"\n",
+   "error": "Error: page.goto: net::ERR_EMPTY_RESPONSE at https://www.apollomusic.co.nz/\nCall log:\n  - navigating to \"https://www.apollomusic.co.nz/\", waiting until \"domcontentloaded\"\n",
    "redirectChain": []
   },
   {
@@ -1453,7 +1502,7 @@
    "text": "Instagram",
    "foundOn": "https://encoreschoolofmusic.co.nz/",
    "kind": "external",
-   "status": 200,
+   "status": 429,
    "finalUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fencoreschoolofmusic%2F&is_from_rle"
   },
   {
@@ -1474,5 +1523,5 @@
   }
  ],
  "notes": [],
- "finishedAt": "2026-12-07T09:42:22.351Z"
+ "finishedAt": "2026-12-07T09:47:11.489Z"
 }
